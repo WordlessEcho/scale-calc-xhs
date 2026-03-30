@@ -2,8 +2,5 @@
   "files.associations": {
     "*.xhsml": "html"
   },
-  "terminal.fontFamily": "Droid Sans Mono Slashed for Powerline",
-  "editor.fontSize": 21,
-  "editor.fontFamily": "'Droid Sans Mono Slashed for Powerline', Consolas, 'Courier New', monospace",
   "workbench.iconTheme": "vscode-icons"
 }
