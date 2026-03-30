@@ -1,0 +1,22 @@
+{
+  "compileType": "miniwidget",
+  "libVersion": "3.149.0",
+  "packOptions": {
+    "ignore": [],
+    "include": []
+  },
+  "setting": {
+    "minified": true,
+    "urlCheck": true,
+    "useNewDevtools": false,
+    "useNewCompiler": true,
+    "sandboxLevel": "strict"
+  },
+  "condition": {},
+  "editorSetting": {
+    "tabIndent": "auto",
+    "tabSize": 2
+  },
+  "appid": "693d7a74b515160001343da2",
+  "projectName": "scale-calculator"
+}

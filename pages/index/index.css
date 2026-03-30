@@ -1,0 +1,7 @@
+slider {
+  margin: 0;
+}
+
+.slider-container > view {
+  margin: 20px 0;
+}

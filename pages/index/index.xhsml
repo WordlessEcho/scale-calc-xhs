@@ -1,0 +1,63 @@
+<!--index.xhsml-->
+<scroll-view class="scrollarea" scroll-y type="list">
+  <view class="container">
+    <showbox>
+      <box>
+        <view class="_ui-input">
+          <text>剩余时间</text>
+        </view>
+        <view class="_ui-input">
+          <input
+            value="{{ timeLeft }}"
+            type="number"
+            inputmode="numeric"
+            placeholder="剩余时间"
+            placeholder-style="color: #3333334D;"
+            bindinput="bindTimeLeftInput"
+          />
+        </view>
+      </box>
+
+      <box>
+        <view class="_ui-input">
+          <text>危险度</text>
+        </view>
+        <view class="_ui-input">
+          <input
+            value="{{ hazardLevel }}"
+            type="number"
+            inputmode="numeric"
+            placeholder="危险度"
+            placeholder-style="color: #3333334D;"
+            bindinput="bindHazardLevelInput"
+          />
+        </view>
+      </box>
+
+      <box>
+        <view class="_ui-space">
+          <view>
+            <text>Boss剩余血量（{{ bossHp / 10 }}%）</text>
+            <slider value="1000" min="0" max="1000" bindchange="bossHpSilderChange" activeColor="#ff2442"/>
+          </view>
+        </view>
+      </box>
+    </showbox>
+
+    <showbox>
+      <box>
+        <view class="_ui-space">
+          <view>
+            <text>鳞片数量：{{ expectedScale }}</text>
+          </view>
+          <view>
+            <text>金鳞片概率：{{ goldProbability }}%</text>
+          </view>
+          <view>
+            <text>银鳞片概率：{{ silverProbability }}%</text>
+          </view>
+        </view>
+      </box>
+    </showbox>
+  </view>
+</scroll-view>
